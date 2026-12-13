@@ -1,0 +1,1 @@
+PASS: login, room lookup, invalid input, reservations, double-booking prevention, status transitions, billing, cancellation, persistence, dashboard and failed-write rollback.
